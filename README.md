@@ -1,36 +1,16 @@
-# ♂️ Welcome to the Locker Room Tools ♂️
+<a href="https://github.com/Locker-Room-Tools/.github/blob/main/profile/locker-300.md">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/lrt-dark.svg">
+  <img src="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/lrt-light.svg" width="100%" alt="Locker Room Tools. Open locker 300.">
+</picture>
+</a>
 
-**Forging software for real masters.**
+<p>We make software for tasks we keep coming back to. Our current projects help developers set up local services and work with coding agents.</p>
 
-We are a collective of developers dedicated to building Right & Disciplined Tools. Whether it's infrastructure orchestration, backend systems, or high-performance utilities, we ensure every bit of code is big, strong, and ready for action.
+<h3>Selected projects</h3>
 
-If you are tired of bloated software and jabroni-tier solutions, you’ve found the right gym.
+<p><img src="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/synapse.svg" width="26" height="26" align="middle" alt=""> <strong><a href="https://github.com/Locker-Room-Tools/synapse">Synapse</a></strong> · Find definitions and trace calls across a local codebase.</p>
 
-## 🛠 Our Creed
+<p><img src="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/synod.svg" width="26" height="26" align="middle" alt=""> <strong><a href="https://github.com/Locker-Room-Tools/synod">Synod</a></strong> · Share model preferences across coding agents.</p>
 
-- **Discipline Over Comfort:** We don't settle for "it works." We strive for perfection, performance, and clean architecture.
-- **The Master's Arsenal:** We build tools that empower developers to take full control of their environment.
-- **No Overhead, Just Power:** Like a high-protein diet, our software contains only the essentials. No bloat, just pure logic.
-- **Universal Hospitality:** Our code is built to be robust, whether it's running in a container, on a server, or a local machine.
-
-## 🏗 Join the Brotherhood
-
-We value strength in code and discipline in logic. If you want to contribute:
-
-- **Respect the Architecture:** Follow the patterns. Don't be a jabroni.
-- **Optimize the Performance:** Make it lean, make it fast.
-- **Submit your PR.**
-
-> [!IMPORTANT]
-> **"The UI is for jabronis, the CLI is for real masters."**
->
-> — *Sheriff Steve Rambo*
-
-
-## 💬 Get in Touch
-
-Have an idea for a tool that would make the world more disciplined? Open an issue or start a discussion.
-
----
-
-**Locker Room Tools** — Strength. Discipline. Hospitality.
+<p><img src="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/rdt.svg" width="26" height="26" align="middle" alt=""> <strong><a href="https://github.com/Locker-Room-Tools/RDT-GO">RDT Go</a></strong> · Generate and check Docker Compose files from presets.</p>
