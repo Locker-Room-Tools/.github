@@ -14,3 +14,5 @@
 <p><img src="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/synod.svg" width="26" height="26" align="middle" alt=""> <strong><a href="https://github.com/Locker-Room-Tools/synod">Synod</a></strong> · Share model preferences across coding agents.</p>
 
 <p><img src="https://raw.githubusercontent.com/Locker-Room-Tools/.github/main/profile/assets/rdt.svg" width="26" height="26" align="middle" alt=""> <strong><a href="https://github.com/Locker-Room-Tools/RDT-GO">RDT Go</a></strong> · Generate and check Docker Compose files from presets.</p>
+
+<p><sub>© 2026 Locker Room Tools contributors · <a href="https://github.com/Locker-Room-Tools/.github/blob/main/ASSETS.md">Profile artwork</a> · All rights reserved.</sub></p>
